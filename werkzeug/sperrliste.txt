@@ -1,0 +1,33 @@
+# Bekannte Original-Kategorien aus Dito! / JinxO.
+# Diese (und sehr ähnliche) Kategorien werden aus der eigenen Liste entfernt.
+# Neue Zeilen einfach unten anfügen, dann: python3 werkzeug/kategorien_bauen.py
+
+# Von Kartenfotos (brettspiele-magazin.de)
+Länder mit Stern(en) in ihrer Flagge
+Assoziiert man mit London
+Bekannte Rapper/innen
+Dinge, die oft kaputt gehen
+Nimmt man täglich in den Mund
+Orte, an denen man ruhig sein muss
+Tiere, die kleiner sind als eine Maus
+Wörter, die den US-Präsidenten beschreiben
+
+# Aus Rezensionen und Regelseiten
+Typisch Deutschland
+Dinge, die in Paaren kommen
+Dinge, die in Paaren auftreten
+Coole Superkräfte
+Länder mit gutem Essen
+Filme, die einen zum Weinen bringen
+Dinge, die Menschen für alles aufgeben würden
+Etwas, das man im Urlaub braucht
+Etwas, das man nicht gerne im Haus hat
+Ein berühmter Schauspieler
+
+# Englische Ausgabe (JinxO), sinngemäß übersetzt
+Dinge, die man zu Instantnudeln isst
+Dinge, die man an den Strand mitnimmt
+Gruselige Geräusche in der Nacht
+Kultfilme
+Orte, an denen es immer kalt ist
+Götter aus Mythologien
