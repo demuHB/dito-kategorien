@@ -1,4 +1,3 @@
 werkzeug/screens/
 __pycache__/
 *.pyc
-.DS_Store
