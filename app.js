@@ -1,4 +1,4 @@
-/* Gleich gedacht! – neue Kategorien für Dito-Abende
+/* DITO – neue Kategorien für Dito-Abende (Fan-Ergänzung)
  * Inoffizielle Fan-Ergänzung. Läuft komplett im Browser (z. B. auf GitHub Pages).
  *
  * Rollen:
@@ -448,8 +448,8 @@
   // ---------- Bausteine der Oberfläche ----------
   function titel(klein = false) {
     return `<header class="titel"${klein ? ' style="margin:6px 0 14px"' : ""}>
-      <div class="blase"${klein ? ' style="font-size:1.6rem;padding:6px 18px 9px"' : ""}>Gleich gedacht!</div>
-      ${klein ? "" : '<div class="unterzeile">Neue Kategorien für euren Dito-Abend</div>'}
+      <div class="blase dito"${klein ? ' style="font-size:1.6rem;padding:6px 18px 9px"' : ""}>DITO</div>
+      ${klein ? "" : '<div class="unterzeile">Neue Kategorien für euren Spieleabend</div>'}
     </header>`;
   }
   function testband(aktiv = einst.test) {

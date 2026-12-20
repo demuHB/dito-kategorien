@@ -1,4 +1,4 @@
-# Gleich gedacht! – neue Kategorien für Dito-Abende
+# DITO – neue Kategorien für Dito-Abende
 
 Inoffizielle Fan-Ergänzung zum Spiel *Dito!* (Spiel des Jahres 2026).
 Rund 900 neue Kategorien, je zwei pro Karte. Wer dran ist, wählt eine aus.
